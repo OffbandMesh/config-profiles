@@ -3,7 +3,7 @@
   "format_version": 1,
   "source": "https://api.meshcore.nz/api/v1/config",
   "credit": "Radio presets maintained by Liam Cottle for MeshCore (meshcore.nz), the list the stock MeshCore app shows. Mirrored unmodified from https://api.meshcore.nz/api/v1/config. Offband's own additions live in offband.json. Credit: https://github.com/OffbandMesh/config-profiles#credit",
-  "updated_at": "2026-11-12T15:20:33Z",
+  "updated_at": "2026-12-07T19:44:18Z",
   "suggested_radio_settings": {
     "info_message": "These presets are suggested by the community.",
     "entries": [
@@ -186,19 +186,25 @@
       },
       {
         "title": "Portugal 433",
-        "description": "433.375MHz / SF9 / BW62.5 / CR6",
+        "description": "433.375MHz / SF9 / BW62.5 / CR6 / 2B",
         "frequency": "433.375",
         "spreading_factor": "9",
         "bandwidth": "62.5",
-        "coding_rate": "6"
+        "coding_rate": "6",
+        "network_settings": {
+          "path_hash_size": 2
+        }
       },
       {
         "title": "Portugal 868",
-        "description": "869.618MHz / SF7 / BW62.5 / CR6",
+        "description": "869.618MHz / SF7 / BW62.5 / CR6 / 2B",
         "frequency": "869.618",
         "spreading_factor": "7",
         "bandwidth": "62.5",
-        "coding_rate": "6"
+        "coding_rate": "6",
+        "network_settings": {
+          "path_hash_size": 2
+        }
       },
       {
         "title": "Slovakia",
